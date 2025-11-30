@@ -1,0 +1,14 @@
+/home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/deps/serde-fea9b94bae4bae45.d: /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/build/serde-be4cd3ebaa2bb795/out/private.rs
+
+/home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/deps/libserde-fea9b94bae4bae45.rlib: /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/build/serde-be4cd3ebaa2bb795/out/private.rs
+
+/home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/deps/libserde-fea9b94bae4bae45.rmeta: /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/build/serde-be4cd3ebaa2bb795/out/private.rs
+
+/home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/plush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/build/serde-be4cd3ebaa2bb795/out/private.rs:
+
+# env-dep:OUT_DIR=/home/plush/FluorescenceAcquisitionSystemBackend/backend/target/release/build/serde-be4cd3ebaa2bb795/out

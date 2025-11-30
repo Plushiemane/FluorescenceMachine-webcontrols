@@ -1,0 +1,16 @@
+[package]
+name = "fluorescence-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4"
+actix-cors = "0.7"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+rppal = "0.18"
+# For camera (using v4l2)
+v4l = "0.14"
+image = "0.25"
+base64 = "0.22"
